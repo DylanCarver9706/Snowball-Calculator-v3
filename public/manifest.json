@@ -1,0 +1,16 @@
+{
+  "name": "Snowball Calculator - Free Debt Payoff Tool",
+  "short_name": "Debt Snowball Calculator",
+  "description": "Free debt snowball method calculator. Calculate your debt payoff strategy and get out of debt faster.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}
